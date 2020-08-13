@@ -9,3 +9,6 @@ watch video below which we are trying to accomplish on the Apple iPad
 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/SWFOzLZCKV8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+[temperature detection app iPad iOS](http://inmemes.com/temperature-detection-on-apple-iPad2.jpg)
